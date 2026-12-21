@@ -14,6 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install lake manifest (Lax forbids committing it in the submission folder)
+        run: cp Scripts/lake-manifest.json lax/ancient-dna-networks/proofs/lake-manifest.json
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: lax/ancient-dna-networks/proofs
