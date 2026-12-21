@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "AncientDnaNetworks: Lean 4 checks for Denisovan Ancestry in Early American Genomes and the Limits of Recovering Gene Networks From Ancient DNA"
+version: "0.1.0"
+date-released: "2026-12-20"
+license: Apache-2.0
+repository-code: "https://github.com/robertnicely50-bot/AncientDnaNetworks"
+authors:
+  - family-names: Nicely
+    given-names: Robert
+    affiliation: "Independent researcher"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - ancient DNA
+  - Denisovan ancestry

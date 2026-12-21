@@ -1,0 +1,18 @@
+specVersion: "1"
+id: lax-678434
+leanVersion: "v4.33.0"
+mathlibVersion: "db584cd6d46c92f209a44c0f1c829460d327499d"
+title: "Denisovan Ancestry in Early American Genomes and the Limits of Recovering Gene Networks From Ancient DNA"
+authors:
+  - name: "Robert Nicely"
+    github: "robertnicely50-bot"
+bibEntries:
+  - |
+    @misc{Nicely2026Denisovan,
+      author = {Nicely, Robert},
+      title = {Denisovan Ancestry in Early American Genomes and the Limits of Recovering Gene Networks From Ancient {DNA}},
+      year = {2026},
+      publisher = {Zenodo},
+      doi = {10.5281/zenodo.24985960},
+      note = {Preprint}
+    }
